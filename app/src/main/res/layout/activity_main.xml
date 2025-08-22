@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/tvInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Info"
+        android:textSize="16sp"
+        android:padding="4dp" />
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Result"
+        android:textSize="14sp"
+        android:padding="4dp" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="224dp"
+        android:layout_height="224dp"
+        android:src="@drawable/demo" />
+
+    <Button
+        android:id="@+id/btnRunQdqNnapi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run QDQ (NNAPI)" />
+
+    <Button
+        android:id="@+id/btnRunQdqCpu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run QDQ (CPU)" />
+
+    <Button
+        android:id="@+id/btnRunInt8Nnapi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run INT8 (NNAPI)" />
+
+    <Button
+        android:id="@+id/btnRunInt8Cpu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Run INT8 (CPU)" />
+
+</LinearLayout>
